@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>ГАЗ Автоцентр — официальный дилер</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Шапка с навигацией -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">
+        <img src="images/logo.png" alt="ГАЗ Автоцентр" class="logo__img">
+        <span class="logo__text">ГАЗ Автоцентр</span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link active" data-target="home">Главная</a></li>
+          <li><a href="#models" class="nav__link" data-target="models">Модели</a></li>
+          <li><a href="#services" class="nav__link" data-target="services">Услуги</a></li>
+          <li><a href="#contact" class="nav__link" data-target="contact">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Главный экран -->
+  <section id="home" class="section hero">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <h1 class="hero__title">Официальный дилер <span class="hero__brand">ГАЗ</span></h1>
+      <p class="hero__subtitle">Весь модельный ряд. Выгодные цены. Сервисное обслуживание.</p>
+      <a href="#contact" class="btn btn--primary hero__btn">Связаться с нами</a>
+    </div>
+  </section>
+
+  <!-- Модельный ряд -->
+  <section id="models" class="section models" hidden>
+    <div class="container">
+      <h2 class="section__title">Модельный ряд</h2>
+      <div class="models__grid">
+        <div class="card">
+          <div class="card__image">
+            <!-- Добавьте изображение: images/gazelle-next.jpg -->
+            <img src="images/gazelle-next.jpg" alt="ГАЗель NEXT">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">ГАЗель NEXT</h3>
+            <p class="card__desc">Бортовой автомобиль, цельнометаллический фургон, микроавтобус. Грузоподъёмность до 1,5 тонн.</p>
+            <a href="#contact" class="btn btn--outline card__btn" data-model="ГАЗель NEXT">Запросить предложение</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__image">
+            <!-- Добавьте изображение: images/gazelle-business.jpg -->
+            <img src="images/gazelle-business.jpg" alt="ГАЗель Бизнес">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">ГАЗель Бизнес</h3>
+            <p class="card__desc">Надёжный автомобиль для малого и среднего бизнеса. Широкая гамма модификаций.</p>
+            <a href="#contact" class="btn btn--outline card__btn" data-model="ГАЗель Бизнес">Запросить предложение</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__image">
+            <!-- Добавьте изображение: images/sobol.jpg -->
+            <img src="images/sobol.jpg" alt="Соболь">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Соболь</h3>
+            <p class="card__desc">Компактный фургон и микроавтобус. Идеален для городских перевозок.</p>
+            <a href="#contact" class="btn btn--outline card__btn" data-model="Соболь">Запросить предложение</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__image">
+            <!-- Добавьте изображение: images/gazon-next.jpg -->
+            <img src="images/gazon-next.jpg" alt="ГАЗон NEXT">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">ГАЗон NEXT</h3>
+            <p class="card__desc">Среднетоннажный грузовик. Грузоподъёмность от 5 до 6,2 тонн.</p>
+            <a href="#contact" class="btn btn--outline card__btn" data-model="ГАЗон NEXT">Запросить предложение</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__image">
+            <!-- Добавьте изображение: images/valdai-next.jpg -->
+            <img src="images/valdai-next.jpg" alt="Валдай NEXT">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Валдай NEXT</h3>
+            <p class="card__desc">Городской развозной грузовик. Современная кабина, манёвренность.</p>
+            <a href="#contact" class="btn btn--outline card__btn" data-model="Валдай NEXT">Запросить предложение</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__image">
+            <!-- Добавьте изображение: images/sadko-next.jpg -->
+            <img src="images/sadko-next.jpg" alt="Садко NEXT">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Садко NEXT</h3>
+            <p class="card__desc">Полноприводный вездеход. Для бездорожья и сложных условий эксплуатации.</p>
+            <a href="#contact" class="btn btn--outline card__btn" data-model="Садко NEXT">Запросить предложение</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Услуги -->
+  <section id="services" class="section services" hidden>
+    <div class="container">
+      <h2 class="section__title">Услуги автоцентра</h2>
+      <div class="services__grid">
+        <div class="service-item">
+          <span class="service-item__icon">🛠️</span>
+          <h3>Продажа новых автомобилей</h3>
+          <p>Полный модельный ряд ГАЗ в наличии и под заказ. Помощь с оформлением кредита и лизинга.</p>
+        </div>
+        <div class="service-item">
+          <span class="service-item__icon">🔧</span>
+          <h3>Сервисное обслуживание</h3>
+          <p>Квалифицированный ремонт, диагностика, замена запчастей. Оригинальные комплектующие.</p>
+        </div>
+        <div class="service-item">
+          <span class="service-item__icon">🚛</span>
+          <h3>Trade-in и выкуп</h3>
+          <p>Обменяйте ваш старый автомобиль на новый ГАЗ с выгодной доплатой. Быстрая оценка.</p>
+        </div>
+        <div class="service-item">
+          <span class="service-item__icon">📄</span>
+          <h3>Страхование и регистрация</h3>
+          <p>Оформление ОСАГО, КАСКО, постановка на учёт в ГИБДД — всё в одном месте.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты и форма -->
+  <section id="contact" class="section contact" hidden>
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <h2 class="section__title section__title--left">Контакты</h2>
+        <ul class="contact__details">
+          <li>
+            <span class="contact__icon">📍</span>
+            <span>г. Минск, ул. Автомобильная, д. 1</span>
+          </li>
+          <li>
+            <span class="contact__icon">📞</span>
+            <a href="tel:+375122233444">+375 (31) 22-33-44</a>
+          </li>
+          <li>
+            <span class="contact__icon">✉️</span>
+            <a href="mailto:sales@gaz-dealer.ru">sales@gaz-dealer.ru</a>
+          </li>
+          <li>
+            <span class="contact__icon">🕒</span>
+            <span>Пн–Сб: 8:00 – 20:00, Вс: 9:00 – 18:00</span>
+          </li>
+        </ul>
+      </div>
+      <div class="contact__form-wrapper">
+        <h3 class="form__title">Заявка на обратный звонок</h3>
+        <form class="form" id="callback-form">
+          <input type="text" name="name" placeholder="Ваше имя" required class="form__input">
+          <input type="tel" name="phone" placeholder="+375 (__) __-__-__" required class="form__input">
+          <select name="model" class="form__input" id="form-model">
+            <option value="">Выберите интересующую модель</option>
+            <option value="ГАЗель NEXT">ГАЗель NEXT</option>
+            <option value="ГАЗель Бизнес">ГАЗель Бизнес</option>
+            <option value="Соболь">Соболь</option>
+            <option value="ГАЗон NEXT">ГАЗон NEXT</option>
+            <option value="Валдай NEXT">Валдай NEXT</option>
+            <option value="Садко NEXT">Садко NEXT</option>
+          </select>
+          <textarea name="message" placeholder="Комментарий (необязательно)" class="form__input form__textarea"></textarea>
+          <button type="submit" class="btn btn--primary form__btn">Отправить заявку</button>
+        </form>
+        <div id="form-message" class="form__message" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 ГАЗ Автоцентр — официальный дилер. Все права защищены.</p>
+      <p class="footer__disclaimer">Данный сайт носит информационный характер и не является публичной офертой.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
